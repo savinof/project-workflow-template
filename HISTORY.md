@@ -41,3 +41,7 @@ format.
 **Codex chat title** — Riutilizzare il workflow di progetto
 
 - Kept a single required actual result field and clarified that CI evidence applies where configured.
+
+## 2026-12-23T13:53:36Z — Document concise handoffs and evidence
+
+- Added guidance for resuming from the issue or draft PR, scoping delegated reviews, and summarizing long-running checks.
