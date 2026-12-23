@@ -17,3 +17,9 @@ format.
 
 - Made the descriptive work title required and the separate chat title optional. Updated the earlier entry to show both fields.
 - Verified the staged entry and checked that a missing chat title is supported.
+
+## 2026-12-23T08:08:48Z — Clarify how new repositories start their Codex history
+
+**Codex chat title** — Riutilizzare il workflow di progetto
+
+- Clarified when to replace inherited template entries and when to preserve an existing project's history.
