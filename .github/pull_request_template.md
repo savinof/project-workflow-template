@@ -17,5 +17,5 @@
 - [ ] Verification covers the affected behavior and records any gaps.
 - [ ] Review material is free of secrets, personal data, and private file links.
 - [ ] Documentation and decision records are current where applicable.
-- [ ] Codex-created commits include their entries in `history.md`.
+- [ ] Codex-created commits include their entries in `HISTORY.md`.
 - [ ] Automated findings have been evaluated or are explicitly pending review.
