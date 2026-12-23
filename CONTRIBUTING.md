@@ -31,8 +31,8 @@ technical review using file and line references.
 
 ## Codex conversation history
 
-Before each commit Codex creates, append one entry to [history.md](history.md).
-Stage it with the work and inspect `git diff --cached -- history.md` before
+Before each commit Codex creates, append one entry to [HISTORY.md](HISTORY.md).
+Stage it with the work and inspect `git diff --cached -- HISTORY.md` before
 committing. Give each new commit its own entry when one conversation produces
 several commits. For an amend, update the entry for that commit.
 

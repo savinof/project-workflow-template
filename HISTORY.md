@@ -23,3 +23,9 @@ format.
 **Codex chat title** — Riutilizzare il workflow di progetto
 
 - Clarified when to replace inherited template entries and when to preserve an existing project's history.
+
+## 2026-12-23T13:17:46Z — Rename the Codex log to HISTORY.md
+
+**Codex chat title** — Riutilizzare il workflow di progetto
+
+- Standardized the filename casing and updated references while retaining previous entries.
