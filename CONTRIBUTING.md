@@ -28,6 +28,21 @@ before coding. Resolve blocking findings and have independent QA derive
 targeted checks from the acceptance criteria. Include applicable failure,
 retry, and recovery cases. Use synthetic data for those checks.
 
+## Handoffs and evidence
+
+- At a handoff or a meaningful milestone, keep a short checkpoint in the
+  existing issue or draft PR. Record the goal, current commit, verified results,
+  authorization or blockers, and the next step. On resumption, recheck any
+  status or authorization that may have changed.
+- When delegating, provide the relevant issue, commit or diff, acceptance
+  criteria, and files or boundaries. Ask for reproducible findings, checks
+  performed, and a verdict. Add earlier context when it affects the decision.
+- For long-running checks, report meaningful state changes and actionable
+  failures. Keep detailed evidence in the CI run or private artifacts as
+  appropriate, and link or excerpt the relevant result. Capture the commit
+  each check verified when recording review or merge evidence. Keep secrets
+  and personal data out of shared updates and artifacts.
+
 ## Final PR review
 
 Review the latest published PR diff against its base. Check acceptance criteria,
