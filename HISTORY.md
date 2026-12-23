@@ -29,3 +29,9 @@ format.
 **Codex chat title** — Riutilizzare il workflow di progetto
 
 - Standardized the filename casing and updated references while retaining previous entries.
+
+## 2026-12-23T13:36:24Z — Document planning and final review
+
+**Codex chat title** — Riutilizzare il workflow di progetto
+
+- Added pre-implementation planning, independent verification for higher-impact changes, and review and CI evidence for the same PR head. Updated the GitHub forms and PR template.

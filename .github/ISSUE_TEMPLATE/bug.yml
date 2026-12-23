@@ -15,6 +15,13 @@ body:
     validations:
       required: true
   - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: Describe what happened, including any relevant error message with private data removed.
+    validations:
+      required: true
+  - type: textarea
     id: expected
     attributes:
       label: Expected behavior
