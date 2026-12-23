@@ -16,6 +16,11 @@ body:
     validations:
       required: true
   - type: textarea
+    id: plan
+    attributes:
+      label: Implementation and verification plan
+      description: Summarize the approach and planned checks, or link the plan if it is recorded separately.
+  - type: textarea
     id: dependencies
     attributes:
       label: Dependencies and scope

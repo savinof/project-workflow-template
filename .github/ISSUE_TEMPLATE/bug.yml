@@ -9,9 +9,10 @@ body:
     validations:
       required: true
   - type: textarea
-    id: observed
+    id: actual
     attributes:
-      label: Observed behavior
+      label: Actual result
+      description: Describe what happened, including any relevant error message with private data removed.
     validations:
       required: true
   - type: textarea
