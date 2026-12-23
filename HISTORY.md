@@ -35,3 +35,9 @@ format.
 **Codex chat title** — Riutilizzare il workflow di progetto
 
 - Added pre-implementation planning, independent verification for higher-impact changes, and review and CI evidence for the same PR head. Updated the GitHub forms and PR template.
+
+## 2026-12-23T13:37:42Z — Consolidate bug report outcome fields
+
+**Codex chat title** — Riutilizzare il workflow di progetto
+
+- Kept a single required actual result field and clarified that CI evidence applies where configured.

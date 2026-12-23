@@ -5,5 +5,5 @@
 - Work on one issue at a time in a dedicated branch. Keep PRs small, use Conventional Commits, and leave the PR open for review.
 - Follow the repository's local checks. Report what changed, the commands and results, what remains untested, and decisions the maintainer should review.
 - For every commit you create in Codex, stage a new entry in [HISTORY.md](HISTORY.md) with the changes it describes. Include a descriptive title and add the chat title separately when available. Follow the [entry format](CONTRIBUTING.md#codex-conversation-history).
-- Before a merge, follow the [final PR review](CONTRIBUTING.md#final-pr-review), use `codex-app-tools:desktop-review` when available in Codex Desktop, and verify review and CI evidence for the same PR head. Update the issue and any roadmap entry after merge.
+- Before a merge, follow the [final PR review](CONTRIBUTING.md#final-pr-review), use `codex-app-tools:desktop-review` when available in Codex Desktop, and verify review and applicable CI evidence for the same PR head. Update the issue and any roadmap entry after merge.
 - Keep secrets and personal data out of code, logs, fixtures, and review material. Use synthetic test inputs and isolate automated tests from live services.

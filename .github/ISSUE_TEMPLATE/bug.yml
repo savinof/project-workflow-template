@@ -9,12 +9,6 @@ body:
     validations:
       required: true
   - type: textarea
-    id: observed
-    attributes:
-      label: Observed behavior
-    validations:
-      required: true
-  - type: textarea
     id: actual
     attributes:
       label: Actual result
